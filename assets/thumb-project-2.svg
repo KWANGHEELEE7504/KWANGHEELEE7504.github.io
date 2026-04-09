@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="title desc">
+  <title id="title">Documentation Platform Thumbnail</title>
+  <desc id="desc">A stylized documentation and editor interface.</desc>
+  <defs>
+    <linearGradient id="gradB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4eadf"/>
+      <stop offset="100%" stop-color="#cfeee4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#gradB)"/>
+  <rect x="58" y="64" width="684" height="322" rx="20" fill="#ffffff" fill-opacity="0.9"/>
+  <rect x="90" y="96" width="160" height="260" rx="14" fill="#f7f1e7"/>
+  <rect x="110" y="122" width="120" height="12" rx="6" fill="#213255" fill-opacity="0.16"/>
+  <rect x="110" y="154" width="106" height="10" rx="5" fill="#213255" fill-opacity="0.12"/>
+  <rect x="110" y="182" width="116" height="10" rx="5" fill="#213255" fill-opacity="0.12"/>
+  <rect x="110" y="210" width="96" height="10" rx="5" fill="#213255" fill-opacity="0.12"/>
+  <rect x="270" y="96" width="440" height="260" rx="14" fill="#fbfdff" stroke="#213255" stroke-opacity="0.14"/>
+  <rect x="296" y="130" width="260" height="16" rx="8" fill="#f95e3d" fill-opacity="0.46"/>
+  <rect x="296" y="164" width="366" height="10" rx="5" fill="#213255" fill-opacity="0.2"/>
+  <rect x="296" y="190" width="340" height="10" rx="5" fill="#213255" fill-opacity="0.16"/>
+  <rect x="296" y="216" width="360" height="10" rx="5" fill="#213255" fill-opacity="0.14"/>
+  <rect x="296" y="250" width="160" height="80" rx="12" fill="#d6f4e8"/>
+  <rect x="470" y="250" width="220" height="80" rx="12" fill="#ffe5ce"/>
+</svg>

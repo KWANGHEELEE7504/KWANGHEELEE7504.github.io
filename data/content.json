@@ -1,0 +1,309 @@
+{
+  "site": {
+    "title": {
+      "ko": "김해리 | 개발자 포트폴리오",
+      "en": "Hae Lee | Developer Portfolio"
+    },
+    "description": {
+      "ko": "웹 퍼포먼스와 사용자 경험을 개선하는 프론트엔드 개발자 포트폴리오입니다.",
+      "en": "A bilingual portfolio focused on frontend performance, accessibility, and product execution."
+    }
+  },
+  "languageToggle": {
+    "current": {
+      "ko": "한국어",
+      "en": "English"
+    },
+    "switchToKo": {
+      "ko": "한국어로 전환",
+      "en": "Switch to Korean"
+    },
+    "switchToEn": {
+      "ko": "영어로 전환",
+      "en": "Switch to English"
+    }
+  },
+  "navigation": [
+    {
+      "id": "about",
+      "label": {
+        "ko": "소개",
+        "en": "About"
+      }
+    },
+    {
+      "id": "skills",
+      "label": {
+        "ko": "기술",
+        "en": "Skills"
+      }
+    },
+    {
+      "id": "projects",
+      "label": {
+        "ko": "프로젝트",
+        "en": "Projects"
+      }
+    },
+    {
+      "id": "contact",
+      "label": {
+        "ko": "연락처",
+        "en": "Contact"
+      }
+    }
+  ],
+  "sections": {
+    "about": {
+      "ko": "About Me",
+      "en": "About Me"
+    },
+    "skills": {
+      "ko": "Core Skills",
+      "en": "Core Skills"
+    },
+    "projects": {
+      "ko": "Selected Projects",
+      "en": "Selected Projects"
+    },
+    "contact": {
+      "ko": "Let's Connect",
+      "en": "Let's Connect"
+    }
+  },
+  "profile": {
+    "name": "Hae Lee",
+    "tagline": {
+      "ko": "Frontend Developer Portfolio",
+      "en": "Frontend Developer Portfolio"
+    },
+    "role": {
+      "ko": "사용자 중심의 제품을 만드는 프론트엔드 개발자",
+      "en": "Frontend Developer Crafting User-Centered Products"
+    },
+    "summary": {
+      "ko": "문제를 빠르게 구조화하고, 명확한 UI와 안정적인 코드로 팀의 실행력을 높입니다. 성능, 접근성, 협업 경험을 모두 개선하는 데 집중합니다.",
+      "en": "I turn ambiguous product ideas into reliable interfaces. My focus is performance, accessibility, and maintainable code that helps teams ship confidently."
+    },
+    "badges": [
+      {
+        "ko": "웹 성능 최적화",
+        "en": "Web Performance"
+      },
+      {
+        "ko": "접근성 우선 설계",
+        "en": "Accessibility First"
+      },
+      {
+        "ko": "데이터 기반 UI",
+        "en": "Data-Driven UI"
+      },
+      {
+        "ko": "빠른 제품 실행",
+        "en": "Fast Product Execution"
+      }
+    ],
+    "ctas": [
+      {
+        "type": "primary",
+        "label": {
+          "ko": "프로젝트 보기",
+          "en": "View Projects"
+        },
+        "href": "#projects"
+      },
+      {
+        "type": "secondary",
+        "label": {
+          "ko": "연락하기",
+          "en": "Contact Me"
+        },
+        "href": "#contact"
+      }
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      {
+        "ko": "저는 문제를 단순화하고 팀이 빠르게 움직일 수 있도록 돕는 프론트엔드 개발자입니다. 기능 구현뿐 아니라 정보 구조, 인터랙션, 운영 효율까지 함께 설계합니다.",
+        "en": "I am a frontend developer who simplifies product problems and helps teams move fast. I care about implementation quality and the structure behind a scalable interface."
+      },
+      {
+        "ko": "최근에는 디자인 시스템 정비, 대시보드 성능 개선, 다국어 경험 고도화를 중심으로 작업했습니다. 코드 리뷰와 문서화로 팀의 개발 속도를 안정적으로 유지하는 데 강점이 있습니다.",
+        "en": "Recently I have worked on design systems, dashboard performance improvements, and bilingual UX updates. I also support delivery speed through clear documentation and practical code reviews."
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": {
+        "ko": "Frontend",
+        "en": "Frontend"
+      },
+      "items": [
+        "JavaScript (ES2023)",
+        "TypeScript",
+        "React",
+        "Vite",
+        "Next.js"
+      ]
+    },
+    {
+      "category": {
+        "ko": "UI Engineering",
+        "en": "UI Engineering"
+      },
+      "items": [
+        "Design Tokens",
+        "Responsive Layout",
+        "WCAG 2.2",
+        "Motion Design",
+        "Storybook"
+      ]
+    },
+    {
+      "category": {
+        "ko": "Collaboration",
+        "en": "Collaboration"
+      },
+      "items": [
+        "GitHub Flow",
+        "Technical Writing",
+        "Code Review",
+        "Product Discovery",
+        "Data-informed Iteration"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": {
+        "ko": "PulseBoard 분석 대시보드",
+        "en": "PulseBoard Analytics Dashboard"
+      },
+      "description": {
+        "ko": "복잡한 KPI를 한눈에 볼 수 있도록 시각화한 SaaS 대시보드입니다. 첫 화면 로딩 시간을 크게 줄이고 필터 UX를 개선했습니다.",
+        "en": "A SaaS dashboard that turns complex KPIs into clear decisions. Improved first paint speed and redesigned filtering interactions for faster analysis."
+      },
+      "tech": [
+        "React",
+        "TypeScript",
+        "Recharts",
+        "TanStack Query"
+      ],
+      "thumbnail": "assets/thumb-project-1.svg",
+      "thumbnailAlt": {
+        "ko": "PulseBoard 프로젝트 썸네일",
+        "en": "PulseBoard project thumbnail"
+      },
+      "links": [
+        {
+          "label": {
+            "ko": "라이브 데모",
+            "en": "Live Demo"
+          },
+          "url": "https://example.com/pulseboard"
+        },
+        {
+          "label": {
+            "ko": "GitHub",
+            "en": "GitHub"
+          },
+          "url": "https://github.com/username/pulseboard"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "FlowDoc 문서 협업 플랫폼",
+        "en": "FlowDoc Documentation Platform"
+      },
+      "description": {
+        "ko": "프로덕트/개발 문서를 일관된 템플릿으로 관리하는 협업 웹앱입니다. 에디터 접근성과 검색 정확도를 높였습니다.",
+        "en": "A collaboration web app for product and engineering docs. Enhanced editor accessibility and improved search relevance."
+      },
+      "tech": [
+        "Next.js",
+        "MDX",
+        "Prisma",
+        "PostgreSQL"
+      ],
+      "thumbnail": "assets/thumb-project-2.svg",
+      "thumbnailAlt": {
+        "ko": "FlowDoc 프로젝트 썸네일",
+        "en": "FlowDoc project thumbnail"
+      },
+      "links": [
+        {
+          "label": {
+            "ko": "케이스 스터디",
+            "en": "Case Study"
+          },
+          "url": "https://example.com/flowdoc"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ko": "Crescendo 디자인 시스템",
+        "en": "Crescendo Design System"
+      },
+      "description": {
+        "ko": "컴포넌트와 토큰을 통합해 여러 제품에서 재사용 가능한 UI 시스템을 구축했습니다. 현재 문서와 컴포넌트 품질을 확장 중입니다.",
+        "en": "A reusable UI system that unified components and tokens across products. The next release is currently in progress."
+      },
+      "tech": [
+        "TypeScript",
+        "Storybook",
+        "CSS Variables",
+        "Testing Library"
+      ],
+      "thumbnail": "assets/thumb-project-3.svg",
+      "thumbnailAlt": {
+        "ko": "Crescendo 프로젝트 썸네일",
+        "en": "Crescendo project thumbnail"
+      },
+      "links": []
+    }
+  ],
+  "projectFallback": {
+    "ko": "현재 링크를 정리 중입니다. 곧 업데이트할게요.",
+    "en": "Links are being prepared and will be updated soon."
+  },
+  "contact": {
+    "intro": {
+      "ko": "새로운 팀, 제품, 프리랜스 협업 제안을 환영합니다. 아래 채널로 연락 주세요.",
+      "en": "I am open to full-time, freelance, and product collaboration opportunities."
+    },
+    "channels": [
+      {
+        "label": {
+          "ko": "이메일",
+          "en": "Email"
+        },
+        "value": "hello@haelee.dev",
+        "href": "mailto:hello@haelee.dev"
+      },
+      {
+        "label": {
+          "ko": "GitHub",
+          "en": "GitHub"
+        },
+        "value": "github.com/username",
+        "href": "https://github.com/username"
+      },
+      {
+        "label": {
+          "ko": "LinkedIn",
+          "en": "LinkedIn"
+        },
+        "value": "linkedin.com/in/username",
+        "href": "https://www.linkedin.com/in/username"
+      }
+    ]
+  },
+  "footer": {
+    "ko": "© 2026 Hae Lee. Built for GitHub Pages.",
+    "en": "© 2026 Hae Lee. Built for GitHub Pages."
+  }
+}

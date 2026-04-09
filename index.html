@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Developer Portfolio</title>
+    <meta
+      name="description"
+      content="A bilingual developer portfolio built with HTML, CSS, and JavaScript."
+    >
+    <meta property="og:title" content="Developer Portfolio">
+    <meta
+      property="og:description"
+      content="A bold and responsive one-page portfolio on GitHub Pages."
+    >
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://username.github.io/">
+    <meta
+      property="og:image"
+      content="https://username.github.io/assets/og-preview.svg"
+    >
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Developer Portfolio">
+    <meta
+      name="twitter:description"
+      content="A bold and responsive one-page portfolio on GitHub Pages."
+    >
+    <meta
+      name="twitter:image"
+      content="https://username.github.io/assets/og-preview.svg"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Sora:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="bg-layer" aria-hidden="true">
+      <div class="bg-shape bg-shape-a"></div>
+      <div class="bg-shape bg-shape-b"></div>
+    </div>
+
+    <header class="topbar reveal" data-reveal>
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-text">Portfolio</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul id="nav-list" class="nav-list"></ul>
+      </nav>
+      <button
+        id="language-toggle"
+        class="language-toggle"
+        type="button"
+        aria-live="polite"
+      ></button>
+    </header>
+
+    <main id="main-content">
+      <section id="hero" class="hero reveal is-visible" data-reveal>
+        <p id="hero-tagline" class="hero-tagline"></p>
+        <h1 id="hero-name" class="hero-name"></h1>
+        <p id="hero-role" class="hero-role"></p>
+        <p id="hero-summary" class="hero-summary"></p>
+        <ul id="hero-badges" class="hero-badges"></ul>
+        <div id="hero-cta" class="hero-cta"></div>
+      </section>
+
+      <section id="about" class="panel reveal" data-reveal>
+        <h2 id="about-heading" class="section-heading"></h2>
+        <div id="about-content" class="about-content"></div>
+      </section>
+
+      <section id="skills" class="panel reveal" data-reveal>
+        <h2 id="skills-heading" class="section-heading"></h2>
+        <div id="skills-grid" class="skills-grid"></div>
+      </section>
+
+      <section id="projects" class="panel reveal" data-reveal>
+        <h2 id="projects-heading" class="section-heading"></h2>
+        <div id="projects-grid" class="projects-grid"></div>
+      </section>
+
+      <section id="contact" class="panel reveal" data-reveal>
+        <h2 id="contact-heading" class="section-heading"></h2>
+        <p id="contact-intro" class="contact-intro"></p>
+        <ul id="contact-links" class="contact-links"></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer reveal" data-reveal>
+      <p id="footer-text"></p>
+    </footer>
+  </body>
+</html>
